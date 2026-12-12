@@ -29,8 +29,6 @@ public class MyEntity {
     public Long id;
 
     
-  git config --global user.email "you@example.com"
-  git config --global user.name "Your Name"
-
+  
     public String field;
 }
